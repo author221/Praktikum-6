@@ -31,24 +31,22 @@ Sesuai aturan keamanan repositori publik, seluruh password di bawah ini hanya me
 
 ## Dokumentasi Pengujian (Screenshot)
 
-> **Catatan:** Pastikan keempat file gambar berikut disimpan di dalam folder `screenshots/` (atau sesuaikan path gambarnya) di dalam repositori GitHub Anda.
-
 ### 1. Contoh Halaman Salah Login
 Menampilkan pesan kesalahan umum (*"Username atau password salah."*) ketika kredensial yang dimasukkan tidak cocok tanpa membocorkan bagian mana yang keliru.
 
-![Contoh Halaman Salah Login](screenshots/Screenshot%202026-12-01%20205931.png)
+![Contoh Halaman Salah Login](screenshots/salah-login.png)
 
 ### 2. Kondisi Keranjang Berisi
 Menampilkan daftar produk periferal PC yang ditambahkan ke dalam keranjang beserta perhitungan subtotal, total belanja, diskon belanja, dan total akhir yang harus dibayar.
 
-![Kondisi Keranjang Berisi](screenshots/Screenshot%202026-12-01%20231514.png)
+![Kondisi Keranjang Berisi](screenshots/keranjang.png)
 
 ### 3. Kondisi Keranjang Saat Stok Limit
 Menampilkan *flash message* peringatan (*"Stok VortexSeries Mono 65% Mechanical Keyboard tidak mencukupi."*) ketika pengguna mencoba menambah jumlah barang melebihi batas stok yang tersedia.
 
-![Kondisi Keranjang Saat Stok Limit](screenshots/Screenshot%202026-12-01%20231529.png)
+![Kondisi Keranjang Saat Stok Limit](screenshots/stok-limit.png)
 
 ### 4. Cookie `PHPSESSID` di DevTools
 Menampilkan bukti penyimpanan cookie sesi `PHPSESSID` pada tab *Application → Cookies* di browser setelah sesi dimulai.
 
-![Cookie PHPSESSID](screenshots/Screenshot%202026-12-01%20210538.png)
+![Cookie PHPSESSID](screenshots/cookie.png)
